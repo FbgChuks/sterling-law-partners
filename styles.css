@@ -1,0 +1,12 @@
+:root{--c:#1e293b;--a:#b45309;--bg:#f8fafc}*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:var(--bg);color:#1f2937;line-height:1.6}
+header{display:flex;justify-content:space-between;align-items:center;padding:1rem 5%;background:var(--c);color:#fff;position:sticky;top:0;z-index:5}
+.logo{color:#fff;font-weight:700;font-size:1.3rem;text-decoration:none}nav a{color:#fff;margin-left:1.2rem;text-decoration:none}#navBtn{display:none;background:none;border:0;color:#fff;font-size:1.4rem}
+.hero{padding:5rem 5%;background:linear-gradient(135deg,var(--c),var(--a));color:#fff}.hero h1{font-size:clamp(2rem,6vw,3.8rem);max-width:14ch;line-height:1.1}.eyebrow{text-transform:uppercase;letter-spacing:.15em}
+section{padding:3rem 5%;max-width:1200px;margin:auto}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.card{background:#fff;padding:1.4rem;border-radius:14px;box-shadow:0 4px 20px rgba(0,0,0,.08)}.btn{display:inline-block;background:var(--a);color:#111;padding:.8rem 1.4rem;border:0;border-radius:999px;font-weight:700;cursor:pointer;text-decoration:none}
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}.tab{padding:.6rem 1rem;border-radius:999px;border:1px solid var(--c);background:#fff;cursor:pointer}.tab.active{background:var(--c);color:#fff}
+label{display:block;margin:.8rem 0}input,select,textarea{display:block;width:100%;max-width:480px;padding:.7rem;margin-top:.3rem;border:1px solid #cbd5e1;border-radius:8px}
+footer{background:var(--c);color:#fff;padding:2rem 5%}.skip{position:absolute;left:-9999px}.skip:focus{left:1rem;background:#fff;padding:.5rem}
+.swatch{height:140px;border-radius:10px;background:linear-gradient(135deg,var(--c),var(--a));margin-bottom:1rem}.accBtn{width:100%;text-align:left;padding:1rem;background:#fff;border:1px solid #e5e7eb;cursor:pointer;font-weight:700}
+:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+@media(max-width:700px){nav{display:none}nav.open{display:block;position:absolute;top:64px;right:5%;background:var(--c);padding:1rem}nav.open a{display:block;margin:.6rem 0}#navBtn{display:block}}
